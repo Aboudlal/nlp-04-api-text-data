@@ -17,6 +17,10 @@ Date: 2026-11
 
 This project is part of the Web Mining and Applied NLP course. I plan to adapt the Extract, Validate, Transform, and Load (EVTL) pipeline to collect airport weather reports and compare how often reports mention fog or rain across selected airports.
 
+## Project Documentation
+
+[View the project documentation](https://aboudlal.github.io/nlp-04-api-text-data/)
+
 ## Data
 
 The starter pipeline retrieves sample posts from [JSONPlaceholder](https://jsonplaceholder.typicode.com/posts). For my custom project, I plan to retrieve airport weather reports from a public API and check that each record includes an airport identifier and report text.
